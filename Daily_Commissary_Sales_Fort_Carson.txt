@@ -1,4 +1,4 @@
-2026-11-28
+2026-11-29
 Items discounted by 45% or more:
 Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.50          54.5%     
 Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
@@ -84,9 +84,9 @@ BEEF STEAKS SW RANCHERO                                                         
 Tyson garlic pepper beef steaks 12 oz                                                    $6.62          $3.32          49.8%     
 CH STYLING GEL                                                                           $6.79          $3.49          48.6%     
 Pure Harmony Grain Free Pet Senior Dry Dog Food                                          $9.68          $3.50          63.8%     
-INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79        50.8% ***   
-INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79        50.8% ***   
-INTER CHICKEN ENCHILADA BOWL                                                             $3.64          $1.79        50.8% ***   
+INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79          50.8%     
+INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79          50.8%     
+INTER CHICKEN ENCHILADA BOWL                                                             $3.64          $1.79          50.8%     
 Pure Harmony Beef & Brown Rice Recipe Dog Food 4 lb bag                                  $8.49          $4.25          49.9%     
 Tyson Ground Beef Pork Loaf                                                              $8.80          $4.29          51.3%     
 TEA LEMONADE RASPBERRY 6PK                                                               $4.39          $1.54          64.9%     
