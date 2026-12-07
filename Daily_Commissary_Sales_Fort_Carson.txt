@@ -1,9 +1,9 @@
-2026-12-06
+2026-12-07
 Items discounted by 45% or more:
 Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
 Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.50          54.5%     
-York Peppermint Patties Dark Chocolate Covered Candy 1.4 oz bag                          $1.23          $0.62        49.6% ***   
-Hershey's Mr. Goodbar Chocolate Candy with Peanuts 1.75 oz package                       $1.23          $0.62        49.6% ***   
+York Peppermint Patties Dark Chocolate Covered Candy 1.4 oz bag                          $1.23          $0.62          49.6%     
+Hershey's Mr. Goodbar Chocolate Candy with Peanuts 1.75 oz package                       $1.23          $0.62          49.6%     
 Imperial 53% Vegetable Oil Spread 16 oz box                                              $1.29          $0.65          50.0%     
 Betty Crocker Oreo Whipped Frosting Creme 13.6 oz                                        $2.12          $0.94          55.7%     
 Betty Crocker Gluten-free Rich & Creamy Coconut Pecan Frosting 15.5 oz tub               $2.12          $0.94          55.7%     
@@ -27,8 +27,8 @@ CLASSIC ROOT BEER SODA                                                          
 RIDGE RUSH SODA                                                                          $2.29          $1.16          49.3%     
 CRISP APPLE SODA                                                                         $2.29          $1.16          49.3%     
 Muir Glen Organic Fire Roasted Diced Tomatoes 14.5 oz can                                $2.50          $1.32          47.2%     
-CANDY CHOC SNACK SZ PEG BG FE                                                            $2.87          $1.44        49.8% ***   
-CANDY SNACK SZ PEG BAG FE                                                                $2.87          $1.44        49.8% ***   
+CANDY CHOC SNACK SZ PEG BG FE                                                            $2.87          $1.44          49.8%     
+CANDY SNACK SZ PEG BAG FE                                                                $2.87          $1.44          49.8%     
 Violife Just like Cream Cheese 100 % Dairy Free 8 Oz                                     $3.49          $1.75          50.0%     
 Violife Cheese Substitute Cheddar Slices 7.05 Oz                                         $3.69          $1.84          50.0%     
 Violife Cheese Sub With Shredded Cheddar Vegan 8 Oz                                      $3.69          $1.84          50.0%     
@@ -92,7 +92,8 @@ TSD and Distribution Beef Ground Lean 16 oz package                             
 Tyson Ground Beef Pork Loaf                                                              $8.42          $3.91          53.6%     
 BEEF BRISKET BURGERS                                                                     $9.78          $4.89          50.0%     
 John Soules Foods Gluten-free Fully Cooked Beef Fajitas 12 oz bag                        $10.55         $5.78          45.2%     
-Glade PlugIns Lavender and Vanilla Scented Oil Refills 5 ct 3.35 fl oz package           $10.78         $5.57          48.3%     
 RIBEYE BEEF STEAK BURGERS                                                                $11.47         $5.60          51.2%     
+Pedigree Variety Pack Choice Cuts in Gravy Wet Dog Food 3 oz pack 18 ct                  $14.41         $7.21          50.0%     
+Tyson Ground Beef Patties 80% 10 Pk 40 Oz                                                $15.28         $7.36          51.8%     
 
 Elapsed Time: N/A
