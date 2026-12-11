@@ -9,7 +9,6 @@ York Peppermint Patties Dark Chocolate Covered Candy 1.4 oz bag                 
 Hershey's Mr. Goodbar Chocolate Candy with Peanuts 1.75 oz package                       $1.23          $0.62          49.6%     
 Imperial 53% Vegetable Oil Spread 16 oz box                                              $1.29          $0.65          50.0%     
 Betty Crocker Gluten-free Rich & Creamy Coconut Pecan Frosting 15.5 oz tub               $2.12          $0.94          55.7%     
-Betty Crocker Oreo Whipped Frosting Creme 13.6 oz                                        $2.12          $0.94          55.7%     
 Nos Caffeine Taurine High Performance Energy Drink 16 fl oz can                          $2.05          $0.99          51.7%     
 DRINK ENERGY RED APPLE                                                                   $1.89          $0.99          47.6%     
 NOS energy drink zero sugar 16 fl oz                                                     $2.05          $0.99          51.7%     
@@ -60,6 +59,7 @@ Rubbermaid Take Along Containers 2 Ct                                           
 Rubbermaid Take Alongs Large Rectangle Food Storage Containers 2 ct package              $5.39          $2.83          47.5%     
 Glade Automatic Apple Cinnamon Spray Refill 6.2 oz spray can                             $5.44          $2.84          47.8%     
 HAIR SPRAY EXTRA HOLD                                                                    $5.82          $2.98          48.8%     
+Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98        68.0% ***   
 Pure Harmony Salmon & Brown Rice Recipe Cat Food 48 oz bag                               $6.29          $3.14          50.1%     
 BIC Flex Titanium Sensitive Razors, 3 Count                                              $6.16          $3.16          48.7%     
 MOUSSE EXTRA HOLD                                                                        $6.42          $3.31          48.4%     
@@ -73,9 +73,11 @@ CH STYLING GEL                                                                  
 INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79          50.8%     
 INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79          50.8%     
 Violife Cheese Substitute Vegan Smoked Provolone Slice 7.05 Oz                           $3.69          $1.84          50.0%     
+Hormel Cure 81 Spiral Sliced Vermont Maple Ham                                           $3.90          $0.97          75.0%     
 HAM SLCD QTR 24OZ                                                                        $8.16          $4.13          49.4%     
 BIG CUP SHELLS N CHS CLUB PACK ECOMM ACP                                                 $4.28          $2.23          47.9%     
 TEA LEMONADE RASPBERRY 6PK                                                               $4.39          $1.54          64.9%     
+Jennieo Turkey Breast                                                                    $4.45          $2.22          50.1%     
 Pure Harmony Grain Free Pet Senior Dry Dog Food                                          $9.68          $4.50          53.5%     
 CURL STRETCH STYLING SPRAY                                                               $9.17          $4.72          48.5%     
 SHAMPOO CURL STRETCH                                                                     $9.17          $4.72          48.5%     
@@ -84,12 +86,12 @@ CURL STRTCH ELONGATING CREAM                                                    
 Hetbahn cupbahn stir fried kimchi 8.72 oz                                                $4.89          $2.49          49.1%     
 John Soules Foods Gluten-free Fully Cooked Beef Fajitas 12 oz bag                        $10.55         $5.78          45.2%     
 Van de Kamp's Crunchy Breaded Jumbo Fish Sticks 23 oz                                    $6.28          $3.32          47.1%     
+Jennieo Ground Turkey Breast                                                             $6.44          $3.22          50.0%     
 DRY SHAMPOO REFRESHING MIST                                                              $13.28         $7.18          45.9%     
 SHAMPOO DRY ADVANCED CLEAN                                                               $13.28         $7.18          45.9%     
 PRPK MT TURKEY MEATBALLS                                                                 $7.34          $3.75          48.9%     
 CURLED STYLING CREAM                                                                     $7.76          $4.00        48.5% ***   
 CURLED FLEXIBLE CURL FOAM                                                                $7.76          $4.00        48.5% ***   
 NOS ENERGY 12PK                                                                          $22.67         $9.99          55.9%     
-Pedigree Variety Pack Choice Cuts in Gravy Wet Dog Food 3 oz pack 18 ct                  $14.41         $7.21          50.0%     
 
 Elapsed Time: N/A
