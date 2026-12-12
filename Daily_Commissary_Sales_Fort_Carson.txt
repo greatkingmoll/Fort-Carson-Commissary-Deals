@@ -1,4 +1,4 @@
-2026-12-11
+2026-12-12
 Items discounted by 45% or more:
 Cesar Canine Cuisine Filet Mignon Flavor Classic Loaf in Sauce Wet Dog Food 3.5 oz t     $1.09          $0.49          55.0%     
 Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
@@ -41,6 +41,7 @@ Cousin Willie's Buttery Explosion Microwave Popcorn 8.7 Oz                      
 Sweet & Salty Kettle Corn 3 Pack                                                         $1.86          $0.95          48.9%     
 Hillshire Farm Beef Smoked Sausage 12 oz package                                         $4.42          $2.02          54.3%     
 Hillshire Farm Beef Polska Kielbasa Smoked Sausage 12 oz package                         $4.42          $2.02          54.3%     
+Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98        68.0% ***   
 SHAMPOO MOISTURE RICH                                                                    $4.08          $2.11          48.3%     
 CONDITIONER MOISTURE RICH                                                                $4.08          $2.11          48.3%     
 Brummel Brown Buttery Spread with Real Yogurt Butter 15 oz pack                          $4.29          $2.15          50.0%     
@@ -58,8 +59,8 @@ Bic Soleil Women's Disposable Razors 4 ct package                               
 Rubbermaid Take Along Containers 2 Ct                                                    $5.39          $2.83          47.5%     
 Rubbermaid Take Alongs Large Rectangle Food Storage Containers 2 ct package              $5.39          $2.83          47.5%     
 Glade Automatic Apple Cinnamon Spray Refill 6.2 oz spray can                             $5.44          $2.84          47.8%     
+Hormel Cure 81 Spiral Sliced Vermont Maple Ham                                           $3.90          $0.97          75.0%     
 HAIR SPRAY EXTRA HOLD                                                                    $5.82          $2.98          48.8%     
-Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98        68.0% ***   
 Pure Harmony Salmon & Brown Rice Recipe Cat Food 48 oz bag                               $6.29          $3.14          50.1%     
 BIC Flex Titanium Sensitive Razors, 3 Count                                              $6.16          $3.16          48.7%     
 MOUSSE EXTRA HOLD                                                                        $6.42          $3.31          48.4%     
@@ -73,7 +74,6 @@ CH STYLING GEL                                                                  
 INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79          50.8%     
 INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79          50.8%     
 Violife Cheese Substitute Vegan Smoked Provolone Slice 7.05 Oz                           $3.69          $1.84          50.0%     
-Hormel Cure 81 Spiral Sliced Vermont Maple Ham                                           $3.90          $0.97          75.0%     
 HAM SLCD QTR 24OZ                                                                        $8.16          $4.13          49.4%     
 BIG CUP SHELLS N CHS CLUB PACK ECOMM ACP                                                 $4.28          $2.23          47.9%     
 TEA LEMONADE RASPBERRY 6PK                                                               $4.39          $1.54          64.9%     
@@ -90,8 +90,8 @@ Jennieo Ground Turkey Breast                                                    
 DRY SHAMPOO REFRESHING MIST                                                              $13.28         $7.18          45.9%     
 SHAMPOO DRY ADVANCED CLEAN                                                               $13.28         $7.18          45.9%     
 PRPK MT TURKEY MEATBALLS                                                                 $7.34          $3.75          48.9%     
-CURLED STYLING CREAM                                                                     $7.76          $4.00        48.5% ***   
-CURLED FLEXIBLE CURL FOAM                                                                $7.76          $4.00        48.5% ***   
+CURLED STYLING CREAM                                                                     $7.76          $4.00          48.5%     
+CURLED FLEXIBLE CURL FOAM                                                                $7.76          $4.00          48.5%     
 NOS ENERGY 12PK                                                                          $22.67         $9.99          55.9%     
 
 Elapsed Time: N/A
