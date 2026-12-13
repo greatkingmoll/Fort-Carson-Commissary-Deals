@@ -1,4 +1,4 @@
-2026-12-12
+2026-12-13
 Items discounted by 45% or more:
 Cesar Canine Cuisine Filet Mignon Flavor Classic Loaf in Sauce Wet Dog Food 3.5 oz t     $1.09          $0.49          55.0%     
 Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
@@ -41,7 +41,7 @@ Cousin Willie's Buttery Explosion Microwave Popcorn 8.7 Oz                      
 Sweet & Salty Kettle Corn 3 Pack                                                         $1.86          $0.95          48.9%     
 Hillshire Farm Beef Smoked Sausage 12 oz package                                         $4.42          $2.02          54.3%     
 Hillshire Farm Beef Polska Kielbasa Smoked Sausage 12 oz package                         $4.42          $2.02          54.3%     
-Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98        68.0% ***   
+Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98          68.0%     
 SHAMPOO MOISTURE RICH                                                                    $4.08          $2.11          48.3%     
 CONDITIONER MOISTURE RICH                                                                $4.08          $2.11          48.3%     
 Brummel Brown Buttery Spread with Real Yogurt Butter 15 oz pack                          $4.29          $2.15          50.0%     
