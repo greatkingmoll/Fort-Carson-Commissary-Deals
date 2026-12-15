@@ -1,24 +1,24 @@
 2026-12-15
 Items discounted by 45% or more:
 Rubbermaid Take Along Containers 2 Ct                                                    $5.39          $0.13          97.6%     
-Cesar Canine Cuisine Filet Mignon Flavor Classic Loaf in Sauce Wet Dog Food 3.5 oz t     $1.09          $0.49          55.0%     
-Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
 Cesar Canine Cuisine Grilled Chicken Flavor Classic Loaf in Sauce Wet Dog Food 3.5 o     $1.09          $0.49          55.0%     
 Cesar Classic Loaf Grilled Steak and Eggs Flavor Wet Dog Food 28 fl oz                   $1.09          $0.49          55.0%     
+Cesar Canine Cuisine Filet Mignon Flavor Classic Loaf in Sauce Wet Dog Food 3.5 oz t     $1.09          $0.49          55.0%     
+Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
 Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.50          54.5%     
 York Peppermint Patties Dark Chocolate Covered Candy 1.4 oz bag                          $1.23          $0.62          49.6%     
 Hershey's Mr. Goodbar Chocolate Candy with Peanuts 1.75 oz package                       $1.23          $0.62          49.6%     
 Betty Crocker Gluten-free Rich & Creamy Coconut Pecan Frosting 15.5 oz tub               $2.12          $0.94          55.7%     
-Nos Caffeine Taurine High Performance Energy Drink 16 fl oz can                          $2.05          $0.99          51.7%     
 DRINK ENERGY RED APPLE                                                                   $1.89          $0.99          47.6%     
 NOS energy drink zero sugar 16 fl oz                                                     $2.05          $0.99          51.7%     
 Full Throttle Citrus Energy Drink 16 fl oz can                                           $2.09          $0.99          52.6%     
 DRINK ENERGY GRAND PRIX GUAVA                                                            $2.05          $0.99          51.7%     
+Nos Caffeine Taurine High Performance Energy Drink 16 fl oz can                          $2.05          $0.99          51.7%     
 Progresso Italian Style Bread Crumbs 15 oz tub                                           $2.28          $1.10          51.8%     
 Progresso Plain Bread Crumbs 15 oz tub                                                   $2.28          $1.10          51.8%     
 Progresso Garlic & Herb Bread Crumbs 15 oz tub                                           $2.28          $1.10          51.8%     
-PROTEIN BAR PEANUT BUTTER CUP                                                            $2.19          $1.11          49.3%     
 Built Puff Protein Bar, Mint Chip, Single Puff Protein Bar 1.44 Oz                       $2.19          $1.11          49.3%     
+PROTEIN BAR PEANUT BUTTER CUP                                                            $2.19          $1.11          49.3%     
 Nabisco Barnums Animals Crackers 2.125 oz box                                            $2.24          $1.14          49.1%     
 CLASSIC GRAPE SODA                                                                       $2.29          $1.16          49.3%     
 CREAM SODA                                                                               $2.29          $1.16          49.3%     
@@ -44,9 +44,11 @@ Hormel Cure 81 Spiral Ham Bone In                                               
 SHAMPOO MOISTURE RICH                                                                    $4.08          $2.11          48.3%     
 CONDITIONER MOISTURE RICH                                                                $4.08          $2.11          48.3%     
 Full circle organic pure honey 12 oz                                                     $4.38          $2.19          50.0%     
+BIG CUP SHELLS N CHS CLUB PACK ECOMM ACP                                                 $4.28          $2.23          47.9%     
 Arm&Hammer Fabric Scent Booster Maui Sunset                                              $4.39          $2.39          45.6%     
 Arm&Hammer Fabric Scent Booster Maui Sunset                                              $4.39          $2.39          45.6%     
 FLEX 5 TRIM AND SHAVE                                                                    $5.39          $2.39          55.7%     
+Hetbahn cupbahn stir fried kimchi 8.72 oz                                                $4.89          $2.49          49.1%     
 LEMON WAFER BAG                                                                          $5.09          $2.59          49.1%     
 VANILLA WAFER BAG                                                                        $5.09          $2.59          49.1%     
 COCOA WAFER BAG                                                                          $5.09          $2.59          49.1%     
@@ -62,18 +64,19 @@ Hormel Cure 81 Spiral Sliced Vermont Maple Ham                                  
 HAIR SPRAY EXTRA HOLD                                                                    $5.82          $2.98          48.8%     
 Pure Harmony Salmon & Brown Rice Recipe Cat Food 48 oz bag                               $6.29          $3.14          50.1%     
 BIC Flex Titanium Sensitive Razors, 3 Count                                              $6.16          $3.16          48.7%     
+Jennieo Ground Turkey Breast                                                             $6.44          $3.22          50.0%     
 MOUSSE EXTRA HOLD                                                                        $6.42          $3.31          48.4%     
 STYLING AID LAMELLAR GLOSS OIL                                                           $6.49          $3.32          48.8%     
 STYLING AID LAMELLAR GLOSS SPRAY                                                         $6.49          $3.32          48.8%     
 STYLING AID LAMELLAR GLOSS SERUM                                                         $6.49          $3.32          48.8%     
 Van De Kamp's Crunchy Fish Fillets 10 ct 19.10 oz package                                $6.28          $3.32          47.1%     
 Van De Kamp's Crunchy Fish Sticks 44 ct 24.6 oz package                                  $6.28          $3.32          47.1%     
+Van de Kamp's Crunchy Breaded Jumbo Fish Sticks 23 oz                                    $6.28          $3.32          47.1%     
 CH STYLING GEL                                                                           $6.79          $3.49          48.6%     
 INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79          50.8%     
 INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79          50.8%     
 SEASONING WURZE LIQUID                                                                   $3.99          $1.99          50.1%     
 HAM SLCD QTR 24OZ                                                                        $8.16          $4.13          49.4%     
-BIG CUP SHELLS N CHS CLUB PACK ECOMM ACP                                                 $4.28          $2.23          47.9%     
 TEA LEMONADE RASPBERRY 6PK                                                               $4.39          $1.54          64.9%     
 Jennieo Turkey Breast                                                                    $4.45          $2.22          50.1%     
 Pure Harmony Grain Free Pet Senior Dry Dog Food                                          $9.68          $4.50          53.5%     
@@ -81,10 +84,7 @@ CURL STRETCH STYLING SPRAY                                                      
 SHAMPOO CURL STRETCH                                                                     $9.17          $4.72          48.5%     
 CONDITIONER CURL STRETCH                                                                 $9.17          $4.72          48.5%     
 CURL STRTCH ELONGATING CREAM                                                             $9.17          $4.72          48.5%     
-Hetbahn cupbahn stir fried kimchi 8.72 oz                                                $4.89          $2.49          49.1%     
 John Soules Foods Gluten-free Fully Cooked Beef Fajitas 12 oz bag                        $10.55         $5.78          45.2%     
-Van de Kamp's Crunchy Breaded Jumbo Fish Sticks 23 oz                                    $6.28          $3.32          47.1%     
-Jennieo Ground Turkey Breast                                                             $6.44          $3.22          50.0%     
 DRY SHAMPOO REFRESHING MIST                                                              $13.28         $7.18          45.9%     
 SHAMPOO DRY ADVANCED CLEAN                                                               $13.28         $7.18          45.9%     
 PRPK MT TURKEY MEATBALLS                                                                 $7.34          $3.75          48.9%     
