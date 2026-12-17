@@ -1,4 +1,4 @@
-2026-12-16
+2026-12-17
 Items discounted by 45% or more:
 Cesar Canine Cuisine Grilled Chicken Flavor Classic Loaf in Sauce Wet Dog Food 3.5 o     $1.09          $0.49          55.0%     
 Cesar Classic Loaf Grilled Steak and Eggs Flavor Wet Dog Food 28 fl oz                   $1.09          $0.49          55.0%     
@@ -16,6 +16,7 @@ Progresso Rich & Hearty Broccoli Cheese with Bacon Soup 18 oz can               
 Progresso Italian Style Bread Crumbs 15 oz tub                                           $2.28          $1.10          51.8%     
 Progresso Plain Bread Crumbs 15 oz tub                                                   $2.28          $1.10          51.8%     
 Progresso Garlic & Herb Bread Crumbs 15 oz tub                                           $2.28          $1.10          51.8%     
+Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.27          75.5%     
 Built Puff Protein Bar, Mint Chip, Single Puff Protein Bar 1.44 Oz                       $2.19          $1.11          49.3%     
 PROTEIN BAR PEANUT BUTTER CUP                                                            $2.19          $1.11          49.3%     
 Nabisco Barnums Animals Crackers 2.125 oz box                                            $2.24          $1.14          49.1%     
@@ -43,7 +44,7 @@ Rubbermaid take alongs medium bowls 3 ea                                        
 Hillshire Farm Beef Smoked Sausage 12 oz package                                         $4.42          $2.02          54.3%     
 Hillshire Farm Beef Polska Kielbasa Smoked Sausage 12 oz package                         $4.42          $2.02          54.3%     
 Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98          68.0%     
-PORK TENDERLOIN TERIYAKI                                                                 $4.42          $2.10          52.5%     
+Tyson Tenderloin Teriyaki                                                                $4.42          $2.10        52.5% ***   
 SHAMPOO MOISTURE RICH                                                                    $4.08          $2.11          48.3%     
 CONDITIONER MOISTURE RICH                                                                $4.08          $2.11          48.3%     
 Full circle organic pure honey 12 oz                                                     $4.38          $2.19          50.0%     
@@ -80,6 +81,8 @@ Van De Kamp's Crunchy Fish Sticks 44 ct 24.6 oz package                         
 Van de Kamp's Crunchy Breaded Jumbo Fish Sticks 23 oz                                    $6.28          $3.32          47.1%     
 PORK TENDERLOIN SSND STKHOUSE                                                            $6.40          $3.36          47.5%     
 CH STYLING GEL                                                                           $6.79          $3.49          48.6%     
+Rebbl juice protein vanilla 12 fl oz                                                     $3.59          $1.82          49.3%     
+PROTEIN STRAWBERRIES & CRME                                                              $3.59          $1.82        49.3% ***   
 INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79          50.8%     
 INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79          50.8%     
 Tyson Ground Beef Pork Loaf                                                              $8.20          $3.69          55.0%     
