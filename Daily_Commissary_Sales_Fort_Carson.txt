@@ -1,4 +1,4 @@
-2026-12-18
+2026-12-19
 Items discounted by 45% or more:
 Cesar Canine Cuisine Grilled Chicken Flavor Classic Loaf in Sauce Wet Dog Food 3.5 o     $1.09          $0.49          55.0%     
 Cesar Classic Loaf Grilled Steak and Eggs Flavor Wet Dog Food 28 fl oz                   $1.09          $0.49          55.0%     
@@ -45,7 +45,7 @@ Rubbermaid take alongs medium bowls 3 ea                                        
 Hillshire Farm Beef Smoked Sausage 12 oz package                                         $4.42          $2.02          54.3%     
 Hillshire Farm Beef Polska Kielbasa Smoked Sausage 12 oz package                         $4.42          $2.02          54.3%     
 Hormel Cure 81 Spiral Ham Bone In                                                        $3.07          $0.98          68.0%     
-Tyson Tenderloin Teriyaki                                                                $4.42          $2.10        52.5% ***   
+Tyson Tenderloin Teriyaki                                                                $4.42          $2.10          52.5%     
 SHAMPOO MOISTURE RICH                                                                    $4.08          $2.11          48.3%     
 CONDITIONER MOISTURE RICH                                                                $4.08          $2.11          48.3%     
 Full circle organic pure honey 12 oz                                                     $4.45          $2.19          50.8%     
@@ -82,7 +82,7 @@ Van de Kamp's Crunchy Breaded Jumbo Fish Sticks 23 oz                           
 PORK TENDERLOIN SSND STKHOUSE                                                            $6.40          $3.36          47.5%     
 CH STYLING GEL                                                                           $6.79          $3.49          48.6%     
 Rebbl juice protein vanilla 12 fl oz                                                     $3.59          $1.82          49.3%     
-PROTEIN STRAWBERRIES & CRME                                                              $3.59          $1.82        49.3% ***   
+PROTEIN STRAWBERRIES & CRME                                                              $3.59          $1.82          49.3%     
 INTER SPICY BEEF RAMEN BOWL                                                              $3.64          $1.79          50.8%     
 INTER BEEF ENCHILADA BOWL                                                                $3.64          $1.79          50.8%     
 SEASONING WURZE LIQUID                                                                   $3.99          $1.99          50.1%     
