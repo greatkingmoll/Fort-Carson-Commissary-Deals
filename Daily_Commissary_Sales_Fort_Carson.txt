@@ -1,25 +1,25 @@
 2026-12-22
 Items discounted by 45% or more:
-Cesar Canine Cuisine Grilled Chicken Flavor Classic Loaf in Sauce Wet Dog Food 3.5 o     $1.09          $0.49          55.0%     
-Cesar Classic Loaf Grilled Steak and Eggs Flavor Wet Dog Food 28 fl oz                   $1.09          $0.49          55.0%     
-Cesar Canine Cuisine Filet Mignon Flavor Classic Loaf in Sauce Wet Dog Food 3.5 oz t     $1.09          $0.49          55.0%     
+Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.27          75.5%     
 Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
+Cesar Canine Cuisine Grilled Chicken Flavor Classic Loaf in Sauce Wet Dog Food 3.5 o     $1.09          $0.49          55.0%     
+Cesar Canine Cuisine Filet Mignon Flavor Classic Loaf in Sauce Wet Dog Food 3.5 oz t     $1.09          $0.49          55.0%     
+Cesar Classic Loaf Grilled Steak and Eggs Flavor Wet Dog Food 28 fl oz                   $1.09          $0.49          55.0%     
 TEA LEMONADE RASPBERRY                                                                   $1.16          $0.56          51.7%     
 York Peppermint Patties Dark Chocolate Covered Candy 1.4 oz bag                          $1.23          $0.62          49.6%     
 Hershey's Mr. Goodbar Chocolate Candy with Peanuts 1.75 oz package                       $1.23          $0.62          49.6%     
 Betty Crocker Gluten-free Rich & Creamy Coconut Pecan Frosting 15.5 oz tub               $2.12          $0.94          55.7%     
-NOS energy drink zero sugar 16 fl oz                                                     $2.05          $0.99          51.7%     
 DRINK ENERGY GRAND PRIX GUAVA                                                            $2.05          $0.99          51.7%     
-DRINK ENERGY RED APPLE                                                                   $1.89          $0.99          47.6%     
 Nos Caffeine Taurine High Performance Energy Drink 16 fl oz can                          $2.05          $0.99          51.7%     
 Full Throttle Citrus Energy Drink 16 fl oz can                                           $2.09          $0.99          52.6%     
+NOS energy drink zero sugar 16 fl oz                                                     $2.05          $0.99          51.7%     
+DRINK ENERGY RED APPLE                                                                   $1.89          $0.99          47.6%     
 Progresso Rich & Hearty Broccoli Cheese with Bacon Soup 18 oz can                        $2.09          $1.06          49.3%     
 Progresso Italian Style Bread Crumbs 15 oz tub                                           $2.28          $1.10          51.8%     
-Progresso Plain Bread Crumbs 15 oz tub                                                   $2.28          $1.10          51.8%     
 Progresso Garlic & Herb Bread Crumbs 15 oz tub                                           $2.28          $1.10          51.8%     
-Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.27          75.5%     
-Built Puff Protein Bar, Mint Chip, Single Puff Protein Bar 1.44 Oz                       $2.19          $1.11          49.3%     
+Progresso Plain Bread Crumbs 15 oz tub                                                   $2.28          $1.10          51.8%     
 PROTEIN BAR PEANUT BUTTER CUP                                                            $2.19          $1.11          49.3%     
+Built Puff Protein Bar, Mint Chip, Single Puff Protein Bar 1.44 Oz                       $2.19          $1.11          49.3%     
 Nabisco Barnums Animals Crackers 2.125 oz box                                            $2.24          $1.14          49.1%     
 CLASSIC GRAPE SODA                                                                       $2.29          $1.16          49.3%     
 CREAM SODA                                                                               $2.29          $1.16          49.3%     
@@ -32,6 +32,7 @@ Muir Glen Organic Fire Roasted Diced Tomatoes 14.5 oz can                       
 HAM SPIRAL HALF BROWN SGR                                                                $2.38          $0.98          59.0%     
 CANDY CHOC SNACK SZ PEG BG FE                                                            $2.87          $1.44          49.8%     
 CANDY SNACK SZ PEG BAG FE                                                                $2.87          $1.44          49.8%     
+Hillshire Farm Bone In Spiral Sliced Half Brown Sugar Ham                                $2.49          $1.02          59.0%     
 Tyson savory campfire pork chops 12 oz                                                   $3.94          $1.50          61.9%     
 Tyson classic garlic and herb boneless pork chops 12 oz                                  $3.94          $1.50          61.9%     
 Olivio Original 60% Vegetable Oil Spread 15 Oz                                           $2.99          $1.54          48.5%     
@@ -52,7 +53,6 @@ Full circle organic pure honey 12 oz                                            
 Arm&Hammer Fabric Scent Booster Maui Sunset                                              $4.39          $2.39          45.6%     
 Arm&Hammer Fabric Scent Booster Maui Sunset                                              $4.39          $2.39          45.6%     
 FLEX 5 TRIM AND SHAVE                                                                    $5.39          $2.39          55.7%     
-Hillshire Farm Bone In Spiral Sliced Half Brown Sugar Ham                                $2.49          $1.02          59.0%     
 LEMON WAFER BAG                                                                          $5.09          $2.59          49.1%     
 VANILLA WAFER BAG                                                                        $5.09          $2.59          49.1%     
 COCOA WAFER BAG                                                                          $5.09          $2.59          49.1%     
@@ -76,9 +76,9 @@ MOUSSE EXTRA HOLD                                                               
 STYLING AID LAMELLAR GLOSS OIL                                                           $6.49          $3.32          48.8%     
 STYLING AID LAMELLAR GLOSS SPRAY                                                         $6.49          $3.32          48.8%     
 STYLING AID LAMELLAR GLOSS SERUM                                                         $6.49          $3.32          48.8%     
-Van De Kamp's Crunchy Fish Fillets 10 ct 19.10 oz package                                $6.28          $3.32          47.1%     
 Van De Kamp's Crunchy Fish Sticks 44 ct 24.6 oz package                                  $6.28          $3.32          47.1%     
 Van de Kamp's Crunchy Breaded Jumbo Fish Sticks 23 oz                                    $6.28          $3.32          47.1%     
+Van De Kamp's Crunchy Fish Fillets 10 ct 19.10 oz package                                $6.28          $3.32          47.1%     
 PORK TENDERLOIN SSND STKHOUSE                                                            $6.40          $3.36          47.5%     
 CH STYLING GEL                                                                           $6.79          $3.49          48.6%     
 Rebbl juice protein vanilla 12 fl oz                                                     $3.59          $1.82          49.3%     
@@ -94,9 +94,7 @@ Pepsi Cola 12 fl oz can 15 pack                                                 
 Mountain Dew Tennessee Original Soda 12 fl oz can 15 pack                                $7.46          $4.00          46.4%     
 Mountain Dew Baja Blast Artificial Tropical Lime Flavor Soda 12 fl oz can 12 pack        $7.46          $4.00          46.4%     
 Pepsi Diet Cola 12 fl oz can 12 pack                                                     $7.46          $4.00          46.4%     
-Pepsi Zero Sugar Wild Cherry Soda 12 fl oz can 12 pack                                   $7.46          $4.00          46.4%     
 Pepsi Diet Soda 12 fl oz can 15 pack                                                     $7.46          $4.00          46.4%     
-Pepsi Caffeine Free Diet Cola 12 fl oz can 12 pack                                       $7.46          $4.00          46.4%     
 Pepsi with A Splash of Mango Juice 12 fl oz can 12 pack                                  $7.46          $4.00          46.4%     
 Pepsi Diet Wild Cherry Cola 12 fl oz can 12 pack                                         $7.46          $4.00          46.4%     
 Mountain Dew Baja Blast Zero Sugar Tropical Lime Flavor Soda 12 fl oz can 12 pack        $7.46          $4.00          46.4%     
@@ -134,17 +132,13 @@ FLOAT VAN HOWLER ZERO SGR 12PK                                                  
 BAJA CABO CTRS ZRO SGR 12PK                                                              $7.46          $4.00          46.4%     
 SODA FREEDOM FUSION LTO 12PK                                                             $7.46          $4.00          46.4%     
 FLOAT VAN HOWLER LTO                                                                     $7.46          $4.00          46.4%     
-SODA DIRTY DEW 12PK                                                                      $7.46          $4.00          46.4%     
-SODA DIRTY DEW ZERO SGR 12PK                                                             $7.46          $4.00          46.4%     
 SODA VAN & CRM O SUGAR LTO                                                               $7.46          $4.00          46.4%     
-2026 TROLLI ZS MGO PNAPL PUNCH                                                           $7.46          $4.00          46.4%     
 2026 TROLLI MGO PNAPL PUNCH                                                              $7.46          $4.00          46.4%     
 SODA VAN & CRM LTO                                                                       $7.46          $4.00          46.4%     
 Pepsi Cola Zero Sugar 12 fl oz can 15 pack                                               $7.46          $4.00          46.4%     
 Mountain Dew Pitch Black Grape Flavor Soda 12 fl oz can 12 pack                          $7.46          $4.00          46.4%     
 Pepsi Cola 12 fl oz can 12 pack                                                          $7.46          $4.00          46.4%     
 Mug Caffeine Free Root Beer Soda 12 fl oz can 12 pack                                    $7.46          $4.00          46.4%     
-Pepsi Wild Cherry Cola 12 fl oz can 12 pack                                              $7.46          $4.00          46.4%     
 Mountain Dew Citrus Soda 12 fl oz can 12 pack                                            $7.46          $4.00          46.4%     
 Pepsi Caffeine Free Cola 12 fl oz can 12 pack                                            $7.46          $4.00          46.4%     
 Mountain Dew Diet Low Calorie Citrus Soda 12 fl oz can 12 pack                           $7.46          $4.00          46.4%     
@@ -159,6 +153,12 @@ Crush Strawberry Soda 12 fl oz can 12 pack                                      
 Crush Diet Orange Soda 12 fl oz can 12 pack                                              $7.46          $4.00          46.4%     
 SODA ORANGE 15PK                                                                         $7.46          $4.00          46.4%     
 Schweppes Ginger Ale Soda 12 fl oz can 12 ct                                             $7.46          $4.00          46.4%     
+Pepsi Caffeine Free Diet Cola 12 fl oz can 12 pack                                       $7.46          $4.00          46.4%     
+Pepsi Zero Sugar Wild Cherry Soda 12 fl oz can 12 pack                                   $7.46          $4.00          46.4%     
+SODA DIRTY DEW 12PK                                                                      $7.46          $4.00          46.4%     
+SODA DIRTY DEW ZERO SGR 12PK                                                             $7.46          $4.00          46.4%     
+2026 TROLLI ZS MGO PNAPL PUNCH                                                           $7.46          $4.00          46.4%     
+Pepsi Wild Cherry Cola 12 fl oz can 12 pack                                              $7.46          $4.00          46.4%     
 PRPK MT CHIPOTLE CHICKEN SKEWERS                                                         $7.67          $4.21          45.1%     
 PRPK MT SWEET BBQ CHICKEN SKEWERS                                                        $7.67          $4.21          45.1%     
 Vaseline Original Healing Jelly 13 Oz                                                    $4.63          $2.37          48.8%     
