@@ -1,4 +1,4 @@
-2026-12-26
+2026-12-27
 Items discounted by 45% or more:
 Wrigley's Orbit Wintermint Sugarfree Gum 14 ct package                                   $1.10          $0.27          75.5%     
 Cesar Canine Cuisine Classic Loaf in Sauce Porterhouse Steak Flavor Wet Dog Food 3.5     $1.09          $0.49          55.0%     
@@ -154,6 +154,7 @@ SODA DIRTY DEW ZERO SGR 12PK                                                    
 Pepsi Wild Cherry Cola 12 fl oz can 12 pack                                              $7.46          $4.00          46.4%     
 PRPK MT CHIPOTLE CHICKEN SKEWERS                                                         $7.67          $4.21          45.1%     
 PRPK MT SWEET BBQ CHICKEN SKEWERS                                                        $7.67          $4.21          45.1%     
+Bridgford Cinnamon Monkey Bread 16 oz box                                                $4.59          $2.35        48.8% ***   
 Vaseline Original Healing Jelly 13 Oz                                                    $4.63          $2.37          48.8%     
 CURL STRETCH STYLING SPRAY                                                               $9.17          $4.72          48.5%     
 SHAMPOO CURL STRETCH                                                                     $9.17          $4.72          48.5%     
